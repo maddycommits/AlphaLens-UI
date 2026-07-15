@@ -1,0 +1,49 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "newProjectRoot": "projects",
+  "projects": {
+    "alphalens-web": {
+      "projectType": "application",
+      "root": "projects/alphalens-web",
+      "sourceRoot": "projects/alphalens-web/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "outputPath": "dist/alphalens-web",
+            "index": "projects/alphalens-web/src/index.html",
+            "browser": "projects/alphalens-web/src/main.ts",
+            "polyfills": ["zone.js"],
+            "tsConfig": "projects/alphalens-web/tsconfig.app.json",
+            "assets": [],
+            "styles": ["projects/alphalens-web/src/styles.css"]
+          },
+          "configurations": {
+            "production": {
+              "outputHashing": "all",
+              "budgets": [
+                { "type": "initial", "maximumWarning": "500kB", "maximumError": "1MB" }
+              ]
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "production": { "buildTarget": "alphalens-web:build:production" },
+            "development": { "buildTarget": "alphalens-web:build:development" }
+          },
+          "defaultConfiguration": "development"
+        }
+      }
+    }
+  }
+}
