@@ -1,8 +1,10 @@
 # AlphaLens UI
 
 Angular multi-app workspace for the AlphaLens platform. Designed as a **separate repository** from the backend services.
-![Uploading image.png…]()
+<img width="2160" height="1380" alt="watchlist" src="https://github.com/user-attachments/assets/55e24d9d-aae8-42b8-87df-d801cba17cd0" />
 
+
+<img width="2160" height="1410" alt="dashboard-mockup-v2" src="https://github.com/user-attachments/assets/d267a88b-7b02-4d4b-a40e-401e20d54646" />
 
 ## Apps
 
